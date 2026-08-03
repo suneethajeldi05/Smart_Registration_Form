@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Registration Portal</title>
+
+    <link rel="stylesheet"
+    href="style.css">
+
+</head>
+
+<body>
+
+
+<div class="container">
+
+
+<!--================ HOME PAGE ================-->
+
+
+<div id="homePage">
+
+
+    <h1>
+
+        Smart Registration Portal
+
+    </h1>
+
+
+    <p class="subtitle">
+
+        Secure and Dynamic Registration System
+
+    </p>
+
+
+    <p class="tagline">
+
+        Register. Validate. Explore. Grow.
+
+    </p>
+
+
+    <p>
+
+        Experience real-time form validation,
+        dynamic interactions and seamless
+        client-side navigation.
+
+    </p>
+
+
+    <type="button" id="startBtn">
+
+        Get Started
+    </button>
+
+
+</div>
+
+
+
+
+<!--================ FORM PAGE ================-->
+
+
+<div id="formPage">
+
+
+    <h1>
+
+        Smart Registration Portal
+
+    </h1>
+
+
+    <p class="subtitle">
+
+        Please fill in all the details carefully.
+
+    </p>
+
+
+
+<form id="registrationForm">
+
+
+
+<!-- NAME -->
+
+
+<div class="form-group">
+
+<label for="name">
+
+    Full Name
+
+</label>
+
+<input type="text"
+id="name"
+placeholder="Enter your full name">
+
+<small id="nameError"></small>
+
+</div>
+
+
+
+
+<!-- EMAIL -->
+
+
+<div class="form-group">
+
+<label for="email">
+
+    Email Address
+
+</label>
+
+<input type="email"
+id="email"
+placeholder="example@gmail.com">
+
+<small id="emailError"></small>
+
+</div>
+
+
+
+
+
+<!-- PHONE -->
+
+
+<div class="form-group">
+
+<label for="phone">
+
+    Phone Number
+
+</label>
+
+<input type="tel"
+id="phone"
+placeholder="Enter your phone number">
+
+<small id="phoneError"></small>
+
+</div>
+
+
+
+
+
+<!-- PASSWORD -->
+
+
+<div class="form-group">
+
+<label for="password">
+
+    Password
+
+</label>
+
+<input type="password"
+id="password"
+placeholder="Create password">
+
+<p id="strength"></p>
+
+<small id="passwordError"></small>
+
+</div>
+
+
+
+
+
+<!-- CONFIRM PASSWORD -->
+
+
+<div class="form-group">
+
+<label for="confirmPassword">
+
+    Confirm Password
+
+</label>
+
+<input type="password"
+id="confirmPassword"
+placeholder="Confirm password">
+
+<small id="confirmError"></small>
+
+</div>
+
+
+
+
+
+<!-- DATE OF BIRTH -->
+
+
+<div class="form-group">
+
+<label for="dob">
+
+    Date of Birth
+
+</label>
+
+<input type="date"
+id="dob">
+
+<small id="dobError"></small>
+
+</div>
+
+
+
+
+
+<!-- GENDER -->
+
+
+<div class="form-group">
+
+
+<label>
+
+    Gender
+
+</label>
+
+
+<div class="gender">
+
+
+<label>
+
+<input type="radio"
+name="gender"
+value="Male">
+
+Male
+
+</label>
+
+
+
+<label>
+
+<input type="radio"
+name="gender"
+value="Female">
+
+Female
+
+</label>
+
+
+
+<label>
+
+<input type="radio"
+name="gender"
+value="Other">
+
+Other
+
+</label>
+
+
+</div>
+
+
+<small id="genderError"></small>
+
+
+</div>
+
+
+
+
+
+
+<!-- SKILLS -->
+
+
+<div class="form-group">
+
+
+<label>
+
+    Skills (Select atleast 2)
+
+</label>
+
+
+<div class="skills">
+
+
+<label>
+
+<input type="checkbox"
+name="skills"
+value="HTML">
+
+HTML
+
+</label>
+
+
+
+<label>
+
+<input type="checkbox"
+name="skills"
+value="CSS">
+
+CSS
+
+</label>
+
+
+
+<label>
+
+<input type="checkbox"
+name="skills"
+value="JavaScript">
+
+JavaScript
+
+</label>
+
+
+
+<label>
+
+<input type="checkbox"
+name="skills"
+value="React">
+
+React
+
+</label>
+
+
+
+</div>
+
+
+<small id="skillsError"></small>
+
+
+</div>
+
+
+
+
+
+
+
+<!-- COUNTRY -->
+
+
+<div class="form-group">
+
+
+<label for="country">
+
+    Country
+
+</label>
+
+
+<select id="country">
+
+<option value="">
+
+    Select Country
+
+</option>
+
+
+<option value="India">
+
+    India
+
+</option>
+
+
+<option value="USA">
+
+    USA
+
+</option>
+
+
+<option value="UK">
+
+    UK
+
+</option>
+
+</select>
+
+
+<small id="countryError"></small>
+
+
+</div>
+
+
+
+
+
+
+<!-- STATE -->
+
+
+<div class="form-group">
+
+
+<label for="state">
+
+    State / City
+
+</label>
+
+
+<select id="state">
+
+<option>
+
+    Select State
+
+</option>
+
+</select>
+
+
+<small id="stateError"></small>
+
+
+</div>
+
+
+
+
+
+
+
+<!-- PROFILE PHOTO -->
+
+
+<div class="form-group">
+
+
+<label for="profile">
+
+    Upload Profile Picture
+
+</label>
+
+
+<input type="file"
+id="profile"
+accept="image/*">
+
+
+</div>
+
+
+
+
+<!-- IMAGE PREVIEW -->
+
+
+<div class="preview-box">
+
+<img
+id="preview"
+src=""
+alt="Profile Preview">
+
+</div>
+
+
+
+
+
+
+<!-- TERMS AND CONDITIONS -->
+
+
+<div class="form-group terms">
+
+
+<label>
+
+<input type="checkbox"
+id="terms">
+
+I agree to the Terms &
+Conditions.
+
+</label>
+
+
+<small id="termsError"></small>
+
+
+</div>
+
+
+
+
+
+
+<!-- REGISTER BUTTON -->
+
+
+<button type="submit">
+
+    Register Now
+
+</button>
+
+
+
+</form>
+
+
+</div>
+
+
+
+
+
+<!--================ SUCCESS PAGE ================-->
+
+
+<div id="successPage">
+
+
+<h1>
+
+    Registration Successful 🎉
+
+</h1>
+
+
+
+<!-- SUCCESS PHOTO -->
+
+
+<div class="success-image">
+
+<img
+id="successPhoto"
+src=""
+alt="Profile Photo">
+
+</div>
+
+
+
+
+<!-- SUCCESS DETAILS -->
+
+
+<div id="successDetails">
+
+</div>
+
+
+
+
+<button type="button" id="homeBtn">
+
+    Go To Home
+
+</button>
+
+
+</div>
+
+
+
+
+
+<!--================ FOOTER ================-->
+
+
+<footer>
+
+    Developed by Suneetha © 2026
+
+</footer>
+
+
+
+</div>
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
